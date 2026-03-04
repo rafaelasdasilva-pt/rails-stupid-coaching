@@ -11,4 +11,12 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index"
+
+  # Quando o browser acede ao URL "/ask",
+  # o Rails executa a ação "ask" dentro do "QuestionsController"
+  get "ask", to: "questions#ask"
+
+  # Quando o browser acede ao URL "/answer" (vindo do formulário),
+  # o Rails executa a lógica da ação "answer" no "QuestionsController"
+  get "answer", to: "questions#answer"
 end
